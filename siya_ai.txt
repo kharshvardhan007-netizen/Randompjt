@@ -1,0 +1,16 @@
+
+from datetime import datetime
+
+print("SIYA: Hello Harshu! I am your personal AI.")
+
+name = input("What should I call you? ")
+
+print(f"SIYA: Nice to see you, {name}!")
+
+task = input("What is your main task today? ")
+
+print("SIYA: Your task has been saved for this session:")
+print(task)
+
+print("SIYA: Current time is", datetime.now().strftime("%I:%M %p"))
+print("SIYA: Let's get started!")
